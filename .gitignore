@@ -1,0 +1,68 @@
+# ===============================
+# Python cache & compiled files
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ===============================
+# Virtual environments
+# ===============================
+venv/
+env/
+.venv/
+.conda/
+.env
+
+# ===============================
+# Jupyter / IPython
+# ===============================
+.ipynb_checkpoints/
+
+# ===============================
+# Streamlit
+# ===============================
+.streamlit/
+
+# ===============================
+# IDEs / Editors
+# ===============================
+.idea/
+.vscode/
+
+# ===============================
+# OS generated files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# Logs & temp files
+# ===============================
+*.log
+*.tmp
+
+# ===============================
+# Data files (do NOT commit)
+# ===============================
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.json
+
+# ===============================
+# Model artifacts (selective)
+# ===============================
+# Keep the trained model required for inference
+!model/xgb_quora_model.pkl
+
+# Ignore any other model dumps
+model/*.pkl
+!model/xgb_quora_model.pkl
+
+# ===============================
+# Kaggle / notebooks output
+# ===============================
+*.zip
+*.tar.gz

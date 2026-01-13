@@ -1,0 +1,10 @@
+streamlit
+xgboost
+scikit-learn
+numpy
+joblib
+nltk
+fuzzywuzzy
+python-Levenshtein
+distance
+nltk
