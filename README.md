@@ -1,6 +1,7 @@
 # Quora Duplicate Question Detector
 
-A machine learning system to identify whether two questions are semantically duplicate, built using engineered NLP features and a tuned XGBoost classifier, and deployed as an interactive Streamlit application.
+An NLP-focused machine learning system for detecting semantically duplicate questions, built using linguistic preprocessing, engineered textual similarity features, and a tuned XGBoost classifier, and deployed as an interactive Streamlit application.
+
 
 [**Live Demo**](https://quora-duplicate-question-detector-oyzu7kdinxpowxqe2gxc89.streamlit.app/)
 
