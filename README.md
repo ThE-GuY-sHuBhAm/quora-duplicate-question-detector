@@ -171,16 +171,8 @@ streamlit run app.py
 
 ---
 
-## 11. Key Design Decisions (Interview Notes)
 
-- Engineered features chosen for interpretability and robustness  
-- Numeric-only XGBoost avoids TF-IDF dimensional explosion  
-- Clear separation of research (notebooks) and production (Streamlit app)  
-- Threshold optimized for real-world cost sensitivity  
-
----
-
-## 12. Future Improvements
+## 11. Future Improvements
 
 - Deep Learning Algorithms
 - Add more features
